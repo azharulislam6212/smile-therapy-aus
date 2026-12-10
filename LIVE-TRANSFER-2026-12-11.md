@@ -1,0 +1,107 @@
+# Live transfer: changes from 2026-12-11
+
+Source commit: `0658ee6` ("updated"). The earlier commit `94f54ad` is only the initial theme import, so it is not part of this transfer.
+
+Three features were added today:
+
+1. **Price colours**: regular, sale and compare-at price colours can now be set in Theme settings. The hard-coded red is gone.
+2. **Sale badge colours**: the sale badge now uses its own background and text colour pickers. The old colour-scheme dropdown is gone. The badge corner radius is adjustable in 1px steps.
+3. **Pricing Policy ("Comp value") popup**: on the product page, a "Comp value ⓘ" link appears under the compare-at price. Clicking it opens a popup with the pricing policy text. It only shows when the product has a compare-at price above its price.
+
+The product page price layout was also restyled: big price, then the compare-at price with "Comp value" under it, then the Sale badge.
+
+---
+
+## 1. Files to copy to the live theme
+
+Copy each file **whole**. Every change in them is from today.
+
+| File | What changed |
+|---|---|
+| `assets/component-price.css` | Appended: Comp value button styles + Pricing Policy popup styles (overlay, 732px card, animation, alignment) |
+| `assets/custom.css` | Removed the hard-coded `color: red` on prices (around line 1072). Appended the new price colour, price layout, sale badge, sold-out badge and comp-value layout rules |
+| `config/settings_schema.json` | New "Price color" group under Colors; sale badge background/text pickers; new **Pricing Policy** settings group; badge radius step 2 → 1 (default 5) |
+| `layout/theme.liquid` | New CSS variables: `--sale-badge-background`, `--sale-badge-text`, `--color-price-regular`, `--color-price-sale`, `--color-price-compare` |
+| `layout/password.liquid` | New CSS variables: `--sale-badge-background`, `--sale-badge-text` |
+| `sections/main-product.liquid` | Liquid at the top decides whether to show the Pricing Policy; the price block gets the `price-block` class and passes `pricing_policy_modal`; the popup `<modal-dialog>` is added after the other popups |
+| `snippets/price.liquid` | New optional `pricing_policy_modal` parameter; compare-at price now wrapped in `div.price__compare` with the Comp value button; `price--has-comp-value` class; sale badge uses `badge--sale` |
+| `snippets/card-product.liquid` | Both sale badges (2 places) now use `badge--sale` instead of `color-{{ settings.sale_badge_color_scheme }}` |
+| `locales/en.default.schema.json` | Labels for all the new settings |
+| `locales/*.json` (31 storefront locale files) | Added two keys under `products.product.price`: `comp_value` and `pricing_policy` |
+
+Storefront locale files, all with the same two-key addition:
+`bg-BG, cs, da, de, el, en.default, es, fi, fr, hr-HR, hu, id, it, ja, ko, lt-LT, nb, nl, pl, pt-BR, pt-PT, ro-RO, ru, sk-SK, sl-SI, sv, th, tr, vi, zh-CN, zh-TW`
+
+> If the live theme has its own translation edits, don't overwrite its locale files. Add only these two keys inside `products.product.price` in each one, for example in `en.default.json`:
+> ```json
+> "comp_value": "Comp value",
+> "pricing_policy": "Pricing Policy"
+> ```
+
+### ⚠️ Do NOT copy `config/settings_data.json`
+
+That file holds the live store's customizer values (colours, logos, links and so on). Overwriting it would reset the live store. Set the values by hand in the customizer instead (step 3).
+
+---
+
+## 2. Upload order (to avoid errors)
+
+1. `locales/en.default.schema.json`, then `locales/*.json` (the translation keys must exist before the schema and liquid that use them)
+2. `config/settings_schema.json`
+3. `assets/component-price.css`, `assets/custom.css`
+4. `layout/theme.liquid`, `layout/password.liquid`
+5. `snippets/price.liquid`, `snippets/card-product.liquid`
+6. `sections/main-product.liquid`
+
+Shopify CLI option (push only these files to the live theme):
+
+```bash
+shopify theme push --theme <LIVE_THEME_ID> \
+  --only assets/component-price.css --only assets/custom.css \
+  --only config/settings_schema.json \
+  --only layout/theme.liquid --only layout/password.liquid \
+  --only sections/main-product.liquid \
+  --only snippets/price.liquid --only snippets/card-product.liquid \
+  --only "locales/*.json"
+```
+
+> Back up the live theme first: **Online Store → Themes → … → Duplicate**.
+
+---
+
+## 3. Customizer settings on live (Theme settings)
+
+| Location | Setting | Value used on dev |
+|---|---|---|
+| Colors → Price color | Regular price | `#FF0000` (default) |
+| Colors → Price color | Sale price | `#FF0000` (default) |
+| Colors → Price color | Compare-at price | `#686868` (default) |
+| Badges | Corner radius | `5px` |
+| Badges | Sale badge background | `#EB001B` (default) |
+| Badges | Sale badge text | `#FFFFFF` (default) |
+| **Pricing Policy** | Enable Pricing Policy | ✅ **ON** (default is OFF, so turn it on) |
+| Pricing Policy | Popup heading | leave blank, so the translated "Pricing Policy" text is used |
+| Pricing Policy | Popup content | default "Comparable Value…" text, or the client's text |
+| Pricing Policy | Alignment | Left |
+
+Click **Save**.
+
+---
+
+## 4. Checklist after going live
+
+- [ ] Product **with** a compare-at price: big sale price, crossed-out compare-at price on the right, "Comp value ⓘ" under it, and the Sale badge
+- [ ] Clicking "Comp value" opens the popup (dark overlay, white card); the X and clicking outside both close it; the page doesn't jump sideways
+- [ ] Product **without** a compare-at price: no Comp value link, and the price uses the "Regular price" colour
+- [ ] Product with variants: switching variants updates the price and the Comp value link correctly
+- [ ] Sold-out product shows the Sold out badge
+- [ ] Collection and home product cards: the Sale badge uses the new colours; the price colour is correct
+- [ ] Check on mobile (< 750px): the popup and price layout look right
+- [ ] Switch to another language: "Comp value" and "Pricing Policy" are translated
+- [ ] Changing the price colour or badge colour in the customizer updates the storefront
+
+---
+
+## 5. Rollback
+
+Restore from the backup made in step 2 (Themes → publish the duplicate), or re-upload the old versions of the files listed in section 1.
