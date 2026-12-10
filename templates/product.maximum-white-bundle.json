@@ -1,0 +1,366 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "146ddb4a-7c85-47b1-96b3-12fe4f32552f": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "4a51bb49-1bd8-4d31-adaa-7ea9e7392bf6": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "146ddb4a-7c85-47b1-96b3-12fe4f32552f",
+        "caption",
+        "price",
+        "4a51bb49-1bd8-4d31-adaa-7ea9e7392bf6",
+        "rating",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 20,
+        "padding_bottom": 12
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"THIS BUNDLE WORKED WONDERS FOR ME. MADE A NOTICEABLE DIFFERENCE AFTER JUST A COUPLE OF APPLICATIONS\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Jojo W.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 16
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the bundle?",
+            "icon": "box",
+            "row_content": "<p>Maimum White Bundle Includes:</p><p>1x V34 Colour Corrector Serum</p><p>1 x Teeth Whitening Pen</p><p>1 x Teeth Whitening Strips (14 Treatments)</p><p>1 x Bamboo Toothbrush</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does the bundle help whiten my teeth?",
+            "icon": "lightning_bolt",
+            "row_content": "<p><strong>✔ </strong>V34 Colour Corrector utilises colour correcting technology. Purple is directly opposite yellow on the colour wheel and is therefore its complementary colour, so a water soluble purple dye is applied to your teeth to cancel out any yellow undertones</p><p><strong>✔ </strong>Oxidising tooth stains with PAP+ increases the lightness and reduces the saturation of yellow stains, whereas V34 balances the warm and cool tones (hue) in your teeth to reveal a more vibrant shade of white</p><p><strong>✔ </strong>Contains mineral ingredients, which can help replenish lost minerals and reduce sensitivity.</p><p><strong>✔ </strong>Teeth Whitening Strips: When applied to your teeth, each strip firmly adheres to the tooth surface and releases the active ingredients of the whitening formula into the tooth’s structure to provide fast whitening, desensitising, and remineralising benefits.</p>",
+            "page": ""
+          }
+        },
+        "dc156c5a-46c9-43e5-acbd-475340353fc0": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "How to use the electric dental cleaning kit?",
+            "icon": "washing",
+            "row_content": "<p>1. Select your desired attachment based on your oral needs.</p><p>2. Turn on the device and alter between modes based on your cleaning needs.</p><p>3. Alter between heads if necessary.</p><p>4. Clean the device and the tip after use. </p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List Of Ingredients",
+            "icon": "question_mark",
+            "row_content": "<p> <strong>V34 Colour Corrector:</strong> Glycerin, Aqua/Water, Sorbitol, Hydrated Silica, Xylitol, Polysorbate 80, Cellulose Gum, Mentha Piperita,(Peppermint) Oil, Phenoxyethanol, Sucralose, Tetrasodium, Pyrophosphate, CI17200/D&C, Red No. 33, CI42090/FD&C Blue No.1, Ethylhexylglycerin.</p><p></p><p><strong>Teeth Whitening Strips: </strong>Glycerin, Propylene Glycol, Deionized Water, Sodium Phytate, Carbomer, Carboxymethyl, Polyvinylpyrrolidone, Menthol</p>",
+            "page": ""
+          }
+        },
+        "2eef6090-250f-48ad-a4ec-4aacca83c975": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "clipboard",
+            "row_content": "<p>✘ Not recommended for children under the age of 8.</p><p>✔ Only buy CE & UL certified Whitening Products</p><p>✔ Please make sure to wash your mouth with warm water after use.</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "disabled": true,
+          "settings": {
+            "heading": "Cons of not using an Ultra Sonic Tooth Cleaner",
+            "icon": "star",
+            "row_content": "<p>Bad dental hygiene can be devastating on teeth and gums. Not only can it be expensive, but it can also lead to bad breath, gum disease, receding gums, dental decay, and even tooth loss.</p><p>This product may also be reffered to as one of the following:</p><p></p><p><em>Calculus remover, Dental irrigator, Dental scaler, Oral irrigator, Plaque remover, Tartar removal tool, Tartar remover, Tooth cleaner, Tooth stain remover, Ultrasonic dental cleaner, Ultrasonic scaler, Ultrasonic tooth cleaner.</em></p><p></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-1",
+        "collapsible-row-3",
+        "dc156c5a-46c9-43e5-acbd-475340353fc0",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "2eef6090-250f-48ad-a4ec-4aacca83c975",
+        "collapsible-row-0"
+      ],
+      "settings": {
+        "caption": "MAXIMUM WHITE BUNDLE",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 32
+      }
+    },
+    "1664880765af092473": {
+      "type": "index-custom-section-bars-au",
+      "blocks": {
+        "e860167c-acfa-42a5-bcaf-b2e5dea19dac": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "1-3 Working Day Delivery With Express Shipping",
+            "sub-title": ""
+          }
+        },
+        "392f3031-3ace-4310-814c-f2b71efc7c4a": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "b13833df-d4ab-41ee-b80e-53ebb71188f5": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan <br> Certified!",
+            "sub-title": ""
+          }
+        },
+        "49928e80-232a-4e08-8900-ddc624320ef6": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "28 Day Money Back Guarantee!",
+            "sub-title": ""
+          }
+        },
+        "832cfa4c-2538-4d4d-aec9-0b063b722a03": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "100,000 Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "e860167c-acfa-42a5-bcaf-b2e5dea19dac",
+        "392f3031-3ace-4310-814c-f2b71efc7c4a",
+        "b13833df-d4ab-41ee-b80e-53ebb71188f5",
+        "49928e80-232a-4e08-8900-ddc624320ef6",
+        "832cfa4c-2538-4d4d-aec9-0b063b722a03"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "1664872804da9fcc65": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "16987739028587b637": {
+      "type": "apps",
+      "blocks": {
+        "c35926ea-a6b8-4f24-9ff6-e3aa95b4da9d": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "c35926ea-a6b8-4f24-9ff6-e3aa95b4da9d"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "169877390493f66362": {
+      "type": "apps",
+      "blocks": {
+        "aba23c72-733a-41d2-a832-51d9304b0bd9": {
+          "type": "shopify://apps/judge-me-reviews/blocks/all_reviews_text/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        },
+        "fec8de7d-6379-44bd-b8ed-1096ddbe2985": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "aba23c72-733a-41d2-a832-51d9304b0bd9",
+        "fec8de7d-6379-44bd-b8ed-1096ddbe2985"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "1664880765af092473",
+    "product-recommendations",
+    "1664872804da9fcc65",
+    "16987739028587b637",
+    "169877390493f66362"
+  ]
+}

@@ -1,0 +1,348 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "5badd25a-b37a-4743-86bd-c3934242acf6": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "61dd6020-3232-4735-ba06-51b848e47253": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "1ec5e2d7-fc31-473b-98b7-50259cd6bf30": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_2.png",
+            "first_tag": "GIFT A LOVED ONE! GET TEETH WHITENING KIT + REFILLS FOR $74.99!  JUST ADD BOTH TO CART!",
+            "second_tag": ""
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "5badd25a-b37a-4743-86bd-c3934242acf6",
+        "price",
+        "61dd6020-3232-4735-ba06-51b848e47253",
+        "1ec5e2d7-fc31-473b-98b7-50259cd6bf30",
+        "caption",
+        "rating",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 12,
+        "padding_bottom": 40
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"Works like a charm, I saw results almost instantly. Much better than those extremely priced whitening companies. A+++\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Maria.W</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 12,
+        "padding_bottom": 4
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_bQ96PA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits",
+            "icon": "heart",
+            "row_content": "<p>✓ Smile care inspired formula<br/>✓ PAP+ technology for a comfortable whitening experience<br/>✓ Quick: 10-minute self-care process<br/>✓ Designed to complement your smile routine<br/>✓ Convenient at-home application<br/>✓ Easy-to-use home care device<br/>✓ Designed for a comfortable whitening experience<br/>✓ Enhance your smile with ease<br/>✓ Effortless self-care<br/>✓ Embrace a brighter, more vibrant you<br/>✓ Blue light technology supports lasting freshness<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List of ingredients (Gels)",
+            "icon": "leaf",
+            "row_content": "<p>Aqua, PVP, Phthalimidoperoxycaproic Acid, Glycerin, Xanthan Gum, Potassium Citrate, Mentha Piperita Oil, CI 77891, Mica, Cellulose Gum, Hydroxyapatite & Sodium Saccharin.<br/><br/><strong>Allergens:</strong> Limonene, Linalool.</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each order of Advanced PAP+ Teeth Whitening Kit consists of:</p><ul><li>1 × Instruction Manual<br/></li><li>1 × Shade Guide<br/></li><li>1 × Blue Light Whitening Accelerator<br/></li><li>6 × 3ml Whitening Gels (up to 18 applications)<br/></li><li>4 × Thermoforming Mouth Trays</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible-row-0": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions + Tips",
+            "icon": "lightning_bolt",
+            "row_content": "<p><strong>1. Mould: </strong>Boil water, let cool for 6–7 minutes. Submerge the tray for 3–4 seconds, place in your mouth, bite gently, and use suction to shape. Hold for 10–15 seconds, then cool in cold water. Repeat for lower tray.</p><p><strong>2. Trim: </strong>After moulding, trim off tabs and extra plastic with sharp scissors. Focus on edges near the gum line for a comfortable fit and to prevent irritation.</p><p><strong>3. Whiten: </strong>Brush and floss before use. Apply 0.5 ml gel to the top tray and 0.5 ml to the bottom tray (1 ml total). Each 3 ml syringe provides 3 full treatments. Insert trays and press lips for a snug fit.</p><p><strong>4. Activate: </strong>Switch on the LED light and attach it to the trays. Wear for 20–45 minutes—start with 20 mins and increase gradually as your teeth adjust. The light enhances whitening results.</p><p><strong>5. Clean: </strong>Rinse your mouth thoroughly and clean your toothbrush after use. Wash trays in lukewarm water, dry, and store in the case provided. Avoid hot water to prevent warping.</p>",
+            "page": ""
+          }
+        },
+        "792a2454-8dbe-40ac-ae87-a745eb01fb9b": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's are the key ingredients of the Teeth Whitening Kit?",
+            "icon": "clipboard",
+            "row_content": "<p>Phthalimidoperoxycaproicacid (PAP) - An alternative to peroxide, PAP is clinically proven to whiten teeth without causing any sensitivity or irritation that ingredients such as peroxide can often cause</p><p>Hydroxyapatie - This ingredient works to rebuild the protective layer of your teeth, replacing minerals that may be lost from the tooth surface and strengthening teeth.</p><p>Potassium Citrate - Suitable for helping to relieve pre-existing teeth sensitivity, potassium citrate can provide protection against external aggressors that can cause discomfort</p>",
+            "page": ""
+          }
+        },
+        "22779142-8db6-4dbf-93b6-ac3fd9d5b799": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Warnings & Caution",
+            "icon": "question_mark",
+            "row_content": "<p>1. Not recommended for use if you have existing dental concerns such as tooth decay or gum sensitivity.<br/></p><p>2. Not suitable for use on crowns, veneers, dentures, or other dental restorations.<br/></p><p>3. Not intended for discolouration related to medical conditions or medications.<br/></p><p>4. Not suitable for users with enamel defects or visible tooth damage.<br/></p><p>5. Not recommended for children under 14 years of age.<br/></p><p>6. Use once daily as directed. Do not exceed the recommended frequency.<br/></p><p>7. Avoid swallowing the product during use.<br/></p><p>8. Avoid contact with eyes and gums.<br/></p><p>9. Do not use while pregnant or breastfeeding.<br/></p><p>10. If irritation occurs, discontinue use and consult a dental professional.</p><p>11. Discontinue use if irritation occurs.</p><p>12. Not suitable for use with crowns, veneers, or denture</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_bQ96PA",
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "collapsible-row-0",
+        "792a2454-8dbe-40ac-ae87-a745eb01fb9b",
+        "22779142-8db6-4dbf-93b6-ac3fd9d5b799"
+      ],
+      "settings": {
+        "caption": "Advanced PAP+ Teeth Whitening Kit",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 4
+      }
+    },
+    "1664879138a5b5d8a3": {
+      "type": "index-custom-section-bars-au",
+      "blocks": {
+        "80912e35-f4b9-4d70-a06a-446127c76cbc": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "1-3 Working Day Delivery With Express Shipping",
+            "sub-title": ""
+          }
+        },
+        "92034d8c-63a9-49d0-ab4c-6430e71b2d95": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "d4513b3d-e805-49f0-9d16-06e8692b13bc": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan<br> Certified!",
+            "sub-title": ""
+          }
+        },
+        "80bdad8b-d5d5-4dc8-b173-325a74b55db3": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "28 Day Money Back Guarantee",
+            "sub-title": ""
+          }
+        },
+        "0a23c0d0-116c-4887-b190-26b1c735f350": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "100,000+ Brighter Smiles!",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "80912e35-f4b9-4d70-a06a-446127c76cbc",
+        "92034d8c-63a9-49d0-ab4c-6430e71b2d95",
+        "d4513b3d-e805-49f0-9d16-06e8692b13bc",
+        "80bdad8b-d5d5-4dc8-b173-325a74b55db3",
+        "0a23c0d0-116c-4887-b190-26b1c735f350"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "16648713477d94ffe9": {
+      "type": "apps",
+      "blocks": {
+        "7c64c780-6d69-4295-bbea-0fbda78a8ad9": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "7c64c780-6d69-4295-bbea-0fbda78a8ad9"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "1664879138a5b5d8a3",
+    "product-recommendations",
+    "16648713477d94ffe9"
+  ]
+}

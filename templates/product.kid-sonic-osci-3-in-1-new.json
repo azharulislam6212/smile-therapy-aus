@@ -1,0 +1,338 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_ijBRGa": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "custom_tags_r6zikP": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_1.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE AUS NEXT DAY DELIVERY",
+            "second_tag": ""
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_ijBRGa",
+        "price",
+        "caption",
+        "rating",
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy",
+        "custom_tags_r6zikP",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><em><strong>\"My dentist literally told me to buy this toothbrush & we've both seen amazing results in my childrens teeth!\"</strong></em></p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Maria. T</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features",
+            "icon": "heart",
+            "row_content": "<p>✓ 3 cleaning modes for different brushing needs<br/>✓ Up to 6,000 rotations per minute<br/>✓ Soft DuPont bristles, gentle on teeth and gums<br/>✓ Built-in 30-second and 2-minute smart timer<br/>✓ Waterproof design for easy cleaning<br/>✓ Long-lasting battery – up to 100+ uses on one full charge<br/>✓ Fast USB-C charging for convenience<br/>✓ Lightweight, kid-friendly design with an ergonomic grip<br/>✓ LED indicators for easy mode selection<br/>✓ Designed by dentists for children<br/>✓ Recommended for children aged 3 to 14 years<br/>✓ Up to 180 days of standby time</p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Specifications",
+            "icon": "question_mark",
+            "row_content": "<ul><li><strong>Material:</strong> ABS main body, DuPont bristles</li><li><strong>Product Size:</strong> 220 mm × 29 mm</li><li><strong>Motor:</strong> Mechanical gear transmission</li><li><strong>Speed:</strong> 3 modes – Low (3,900 RPM), Medium (4,800 RPM), High (6,000 RPM)</li><li><strong>Timer:</strong> 2-minute automatic timer with 30-second quadrant reminders</li><li><strong>Waterproof Level:</strong> IP67-rated</li><li><strong>Battery Capacity:</strong> 800 mAh</li><li><strong>Charging Method:</strong> USB-C direct charging</li><li><strong>Usage Time:</strong> 100+ uses on a full 3-hour charge</li><li><strong>Working Voltage:</strong> DC 3.7V</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9cVYxx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the Box?",
+            "icon": "box",
+            "row_content": "<ul><li>Sonic Electric Toothbrush</li><li>2x Additional Heads</li><li>1x USB-C Charging Cable</li><li>1x Manual</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KxjPMz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "lightning_bolt",
+            "row_content": "<ol><li>This product is not recommended for children under 3 years of age.</li><li>Avoid pressing too hard on teeth and gums to prevent irritation or damage.</li><li>Replace the brush head every 3 months or sooner if the bristles become worn.</li></ol>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3AYbaj": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Maintenance & Care",
+            "icon": "check_mark",
+            "row_content": "<ol><li><strong>Cleaning:</strong> After each use, rinse the brush head under running water to remove toothpaste and debris. Shake off excess water and allow it to dry.</li><li><strong>Brush Head Replacement:</strong> Replace the brush head every 3 months or sooner if the bristles become frayed.</li><li><strong>Storage:</strong> Store the toothbrush in a clean, dry place. Avoid leaving it immersed in water.</li><li><strong>Charging:</strong> Charge the toothbrush using the provided USB-C cable. A full charge provides up to 100+ uses.</li><li><strong>Battery Care:</strong> Fully charge the toothbrush before first use. Avoid unnecessary prolonged charging.</li></ol>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "collapsible_row_9cVYxx",
+        "collapsible_row_KxjPMz",
+        "collapsible_row_3AYbaj"
+      ],
+      "settings": {
+        "caption": "Kids Sonic Oscillating 3-In-1 Electric Toothbrush",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 24
+      }
+    },
+    "index_custom_section_bars_au_eM3dtz": {
+      "type": "index-custom-section-bars-au",
+      "blocks": {
+        "bars_9NyRb3": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "1- 3 Working Day Delivery",
+            "sub-title": ""
+          }
+        },
+        "bars_zEQ7QL": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "bars_zh7RRE": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "28 Day Money Back Guarantee",
+            "sub-title": ""
+          }
+        },
+        "bars_dLC73d": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        },
+        "bars_Vm7cmT": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan",
+            "sub-title": "We care about our furry friends! Vegan Certified"
+          }
+        }
+      },
+      "block_order": [
+        "bars_9NyRb3",
+        "bars_zEQ7QL",
+        "bars_zh7RRE",
+        "bars_dLC73d",
+        "bars_Vm7cmT"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Screenshot_2022-09-15_at_17.53.53.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YwK6CX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YwK6CX"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "index_custom_section_bars_au_eM3dtz",
+    "product-recommendations",
+    "166469373771a677b6",
+    "loox-product-reviews-app-section"
+  ]
+}

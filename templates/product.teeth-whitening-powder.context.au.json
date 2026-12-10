@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.teeth-whitening-powder.json",
+  "context": {
+    "market": "au"
+  },
+  "sections": {
+    "rich-text-0": {
+      "settings": {},
+      "blocks": {
+        "heading": {
+          "settings": {
+            "heading": "<p>\"SUCH A GEM FIND!, I ADD IT ON TOP OF MY TOOTHPASTE EVERY 3 DAYS AND CAN FEEL MY TEETH MUCH CLEANER AND MORE REFRESHED! - WILL BE COMING BACK\"</p>"
+          }
+        }
+      }
+    }
+  }
+}

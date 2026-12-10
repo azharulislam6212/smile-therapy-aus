@@ -1,0 +1,324 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "e12aa064-3476-4d6e-84b8-232130e6e213": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "8252e4b3-a902-4fe2-977b-fed6ba3c0ce7": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "dropdown"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "e12aa064-3476-4d6e-84b8-232130e6e213",
+        "price",
+        "8252e4b3-a902-4fe2-977b-fed6ba3c0ce7",
+        "caption",
+        "rating",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 8,
+        "padding_bottom": 20
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<h3>\"GENUINELY WISH I FOUND THIS SOONER, MY MOUTH FEELS BRAND NEW EVERY DAY - NEVER THOUGHT I'D ENJOY BRUSHING THIS MUCH + LOVE THE DESIGN 10/10\"</h3>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Mary. D</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 8
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Features:",
+            "icon": "lightning_bolt",
+            "row_content": "<p>✔ Over 4000 bristles for precise brushing. (63%) higher than the average Electric Toothbrush)</p><p>✔ Integrated tongue brush for comprehensive clean</p><p>✔ Magnetic & Rapid Charging</p><p>✔ 3 Cleaning Modes to meet all your oral needs</p><p>✔Portable & Durable - it's perfect for both home & travel including a seamless travel case.</p><p>✔ Remove stubborn calculus, tartar and teeth stains.</p><p>✔ 2 Minutes Smart Timer</p><p>✔ Advanced Vibration Technology - Up to 36,000 times per minute high intensity frequency.</p><p>✔ Approved & Recommended by Dentists worldwide!</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the box?",
+            "icon": "box",
+            "row_content": "<p>Each order of Air Electric Toothbrush consists of:</p><p>1x Air Premium Electric Toothbrush</p><p>1x Premium Gift Box</p><p>2x Additional Heads</p><p>1x Magnetic Charging Base</p><p>1x Manual</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3FRKzh": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How to use the Air Electric Toothbrush",
+            "icon": "question_mark",
+            "row_content": "<p><strong>1. Preparation</strong>: Wet bristles, apply toothpaste.</p><p><strong>2. Power On & Mode</strong>: Activate, select mode.</p><p><strong>3. Brushing</strong>: Place close, move slowly. Vibrates every 30 to alert.</p><p><strong>4. Auto Shutdown</strong>: Stops after 2 mins.</p><p><strong>5. Safe Removal</strong>: Turn off before taking out.</p><p><strong>6. Cleaning</strong>: Rinse, dry after use.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hCAKDt": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "check_mark",
+            "row_content": "<p>✘ Not recommend to use by Children under the age of 9.</p><p>✔ Only buy CE, UL, FDA, FC Certified Electric Toothbrushes.</p><p>✔ Please make sure to wash your mouth with warm water after use.</p><p>✔ Includes 1 year manufacturer warranty.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_VjTe9p": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cons of not using Air Electric Toothbrush",
+            "icon": "star",
+            "row_content": "<p><strong>Here is a list of cons of not using an Air Electric Toothbrush when compared to regular toothbrushes or other electric toothbrushes on the market:</strong></p><ul><li><strong>Incomplete Cleaning</strong>: Manual brushing might miss hard-to-reach areas, leading to inadequate plaque removal.</li><li><strong>Less Effective</strong>: Traditional brushes may not provide the same level of thoroughness and precision as Air.</li><li><strong>Lack of Timer</strong>: Without timed pauses, brushing sessions might be uneven, risking inconsistent cleaning.</li><li><strong>Limited Features</strong>: Manual brushing lacks features like integrated tongue brush and multiple cleaning modes.</li><li><strong>Missed Benefits</strong>: Not using Air means missing out on dentist-approved quality and enhanced oral care experience.</li><li><strong>Less Convenience</strong>: Manual brushing lacks the travel-friendliness and effortless charging of Air.</li><li><strong>Potential Gum Issues</strong>: Improper technique could lead to gum irritation or damage over time.</li><li><strong>Less Investment in Oral Health</strong>: Skipping Air means foregoing an advanced, long-lasting oral care tool.</li><li><strong>Risk of Staining</strong>: Without Air's precise cleaning, teeth might become stained and lose their brightness.</li><li><strong>Overall Oral Health</strong>: Inconsistent brushing might impact overall oral health and potentially lead to dental problems.</li></ul><p>This product may also be referred to as one of the following:</p><p><em>Electric Toothbrush, Best Electric Toothbrush, Dentist-Approved Toothbrush, Oral Care Electric Toothbrush, Sonic Air Toothbrush, Smart Electric Brush, Premium Electric Toothbrush, Rechargeable Toothbrush</em></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "collapsible_row_3FRKzh",
+        "collapsible_row_hCAKDt",
+        "collapsible_row_VjTe9p"
+      ],
+      "settings": {
+        "caption": "AIR ELECTRIC TOOTHBRUSH",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 16
+      }
+    },
+    "1664881167dd9161d3": {
+      "type": "index-custom-section-bars-au",
+      "blocks": {
+        "64dc5b2c-0b32-4031-b56f-2d351905ed1a": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "1-3 Working Day Delivery With Express Shipping",
+            "sub-title": ""
+          }
+        },
+        "24fa82f4-54bc-42e1-9cc2-db38b1687d7a": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "f1e018cc-2123-4109-8ab9-bc805f0e7119": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan Certified!",
+            "sub-title": ""
+          }
+        },
+        "cf77f8b4-535f-459f-8bee-044b958131bd": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "28 Day Money Back Guarantee",
+            "sub-title": ""
+          }
+        },
+        "f3e25cd0-e97b-42b6-b81a-3a18470c58e6": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "100,000+ Brighter Smiles",
+            "sub-title": ""
+          }
+        }
+      },
+      "block_order": [
+        "64dc5b2c-0b32-4031-b56f-2d351905ed1a",
+        "24fa82f4-54bc-42e1-9cc2-db38b1687d7a",
+        "f1e018cc-2123-4109-8ab9-bc805f0e7119",
+        "cf77f8b4-535f-459f-8bee-044b958131bd",
+        "f3e25cd0-e97b-42b6-b81a-3a18470c58e6"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Untitled_design_-_2022-09-15T164940.840_ad0561e3-dd2d-4cad-85c2-a5eaf789cae3.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "1664870774e164b7b9": {
+      "type": "apps",
+      "blocks": {
+        "f73843d3-8e55-46a2-a788-fb9aa13c938d": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "f73843d3-8e55-46a2-a788-fb9aa13c938d"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "1664881167dd9161d3",
+    "product-recommendations",
+    "1664870774e164b7b9"
+  ]
+}

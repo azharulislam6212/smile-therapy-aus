@@ -1,0 +1,64 @@
+{%- comment -%}
+  Returns the swatch color for a variant name.
+  Theme setting format, one per line: Dark Olive Green: #556B2F
+{%- endcomment -%}
+{%- liquid
+  assign target = name | downcase | strip
+  assign found = ''
+  assign raw_lines = settings.color_swatches | newline_to_br | replace: '<br />', '|||' | replace: '<br/>', '|||' | replace: '<br>', '|||'
+  assign lines = raw_lines | split: '|||'
+
+  for line in lines
+    if found == blank
+      assign clean = line | strip
+      if clean != blank and clean contains ':'
+        assign parts = clean | split: ':'
+        assign entry_name = parts[0] | downcase | strip
+        assign entry_code = parts[1] | strip
+        if entry_name == target and entry_code != blank
+          assign hex_body = entry_code | remove: '#' | strip
+          assign hex_test = hex_body | downcase | remove: '0' | remove: '1' | remove: '2' | remove: '3' | remove: '4' | remove: '5' | remove: '6' | remove: '7' | remove: '8' | remove: '9' | remove: 'a' | remove: 'b' | remove: 'c' | remove: 'd' | remove: 'e' | remove: 'f'
+          if hex_test == blank and hex_body != blank
+            assign found = hex_body | prepend: '#'
+          else
+            assign found = entry_code
+          endif
+        endif
+      endif
+    endif
+  endfor
+
+  if found == blank
+    case target
+      when 'snow white'
+        assign found = '#fffafa'
+      when 'midnight black'
+        assign found = '#2b1b17'
+      when 'hot pink'
+        assign found = '#ff69b4'
+      when 'pink'
+        assign found = '#ffc0cb'
+      when 'graphite'
+        assign found = '#383428'
+      when 'green'
+        assign found = '#1bffbb'
+      when 'navy'
+        assign found = '#000080'
+      when 'silver'
+        assign found = '#c0c0c0'
+      when 'aqua'
+        assign found = '#00ffff'
+      when 'red'
+        assign found = '#ff0000'
+      when 'yellow'
+        assign found = '#ffed00'
+      when 'maroon', 'marron'
+        assign found = '#800000'
+      when 'dark olive green'
+        assign found = '#556b2f'
+      else
+        assign found = target | replace: ' ', ''
+    endcase
+  endif
+-%}
+{{- found -}}

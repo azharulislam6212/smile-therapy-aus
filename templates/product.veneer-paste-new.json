@@ -1,0 +1,338 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_ijBRGa": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "custom_tags_r6zikP": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_1.png",
+            "first_tag": "OUR BIGGEST SALE YET | FREE AUS NEXT DAY DELIVERY",
+            "second_tag": ""
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_ijBRGa",
+        "price",
+        "caption",
+        "rating",
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy",
+        "custom_tags_r6zikP",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"Incredible! My veneers look brand new stains gone and brighter than ever! The only whitening polish that actually works what a great find!\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Sara. R</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits",
+            "icon": "heart",
+            "row_content": "<p>✔ Non-abrasive formula for gentle, daily use<br/>✔ Refreshes the appearance of veneers, bonding, and implants<br/>✔ Helps lift surface stains without harsh scrubbing<br/>✔ Safe for sensitive teeth and gums<br/>✔ Ideal for veneers, composite bonding, crowns, implants & bridges<br/>✔ Leaves your smile feeling radiant and fresh<br/>✔ 1 of a kind, unique formula<br/>✔ Trusted formulation developed with expert input<br/>✔ Supports a brighter-looking smile without harsh chemicals<br/>✔ Formulated to help reduce future stains</p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Ingredients",
+            "icon": "leaf",
+            "row_content": "<p>Glycerin, Aqua, Hydrated Silica, Pentasodium Triphosphate, Perlite, PVP, Sodium Bicarbonate, Cellulose Gum, CI 77891, Cocamidopropyl Betaine, Mentha Arvensis Leaf Oil, Sodium Fluoride, Sodium Saccharin, Menthol, Aroma, Tocopheryl Acetate, Sodium Chloride, Limonene, Linalool.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9cVYxx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What's in the Box?",
+            "icon": "box",
+            "row_content": "<p>Each order of Veneer & Composite Whitening Polish Toothpaste consists of:</p><ul><li>1x Veneers & Composite Whitening Polish Toothpaste (75ml)</li><li>1x Premium Box Packaging</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KxjPMz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "lightning_bolt",
+            "row_content": "<ol><li>For adult use only, keep out of reach of children.</li><li>Avoid swallowing the product; rinse thoroughly after use.</li><li>Do not use on damaged or sensitive areas without consulting a dentist.</li><li>Store in a cool, dry place with the cap tightly closed to prevent contamination.</li></ol>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3AYbaj": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How to use?",
+            "icon": "check_mark",
+            "row_content": "<p><strong>1. Apply:</strong> Use a pea-sized amount on your toothbrush.</p><p><strong>2. Brush:</strong> Gently brush your teeth in circular motions for 2 minutes, focusing on veneers and stained areas.</p><p><strong>3. Rinse:</strong> Rinse thoroughly with water and enjoy your brighter, cleaner smile!</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "collapsible_row_9cVYxx",
+        "collapsible_row_KxjPMz",
+        "collapsible_row_3AYbaj"
+      ],
+      "settings": {
+        "caption": "Veneer & Composite Whitening Polish Toothpaste",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 24
+      }
+    },
+    "index_custom_section_bars_au_eM3dtz": {
+      "type": "index-custom-section-bars-au",
+      "blocks": {
+        "bars_9NyRb3": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-2.png",
+            "title": "1- 3 Working Day Delivery",
+            "sub-title": ""
+          }
+        },
+        "bars_zEQ7QL": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-1.png",
+            "title": "Safe, Tested & Certified!",
+            "sub-title": ""
+          }
+        },
+        "bars_zh7RRE": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-4.png",
+            "title": "28 Day Money Back Guarantee",
+            "sub-title": ""
+          }
+        },
+        "bars_dLC73d": {
+          "type": "Bars",
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-5.png",
+            "title": "500,000 + Brighter Smiles",
+            "sub-title": ""
+          }
+        },
+        "bars_Vm7cmT": {
+          "type": "Bars",
+          "disabled": true,
+          "settings": {
+            "icon_img": "shopify://shop_images/feat-icon-3.png",
+            "title": "100% Vegan",
+            "sub-title": "We care about our furry friends! Vegan Certified"
+          }
+        }
+      },
+      "block_order": [
+        "bars_9NyRb3",
+        "bars_zEQ7QL",
+        "bars_zh7RRE",
+        "bars_dLC73d",
+        "bars_Vm7cmT"
+      ],
+      "settings": {
+        "bg": "shopify://shop_images/Screenshot_2022-09-15_at_17.53.53.png"
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YwK6CX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YwK6CX"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "index_custom_section_bars_au_eM3dtz",
+    "product-recommendations",
+    "166469373771a677b6",
+    "loox-product-reviews-app-section"
+  ]
+}

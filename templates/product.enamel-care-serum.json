@@ -1,0 +1,281 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "body"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_ijBRGa": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy": {
+          "type": "shopify://apps/afterpay-on-site-messaging/blocks/payments-messaging/f45a5524-d177-4475-bf59-281efd2215a8",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "md",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "custom_tags_Dw3ygr": {
+          "type": "custom_tags",
+          "settings": {
+            "tag_icon_1": "shopify://shop_images/Untitled_design_88_1.png",
+            "first_tag": "SPECIAL DEAL: GET ENAMEL CARE SERUM + HYALURONIC SERUM FOR $54.99 ! JUST ADD BOTH TO CART",
+            "second_tag": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_ijBRGa",
+        "price",
+        "afterpay_on_site_messaging_payments_messaging_LBfTiy",
+        "caption",
+        "custom_tags_Dw3ygr",
+        "rating",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "thumbnail_slider",
+        "media_size": "small",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "rich-text-0": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>\"I went from not being able to eat hot food or even ice cream due to sensitivity and now don't even notice. Can verify it defo works\"</p>",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>- Connor. E</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "accent-2",
+        "full_width": false,
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible-content": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible-row-3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Benefits of using Enamel Care Serum",
+            "icon": "heart",
+            "row_content": "<p>✓ Designed for a gentle experience<br/>✓ Supports strong-feeling teeth<br/>✓ Helps protect your smile with regular use<br/>✓ Designed to support daily smile care<br/>✓ Created with comfort in mind for eating and drinking<br/>✓ Promotes a brighter smile<br/>✓ Enhances your daily smile routine<br/>✓ Boosts confidence in oral care<br/>✓ Complements your brushing routine<br/>✓ Supports lasting freshness with daily use<br/>✓ Designed for visible freshness over time<br/>✓ Convenient and easy to use</p>",
+            "page": ""
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "List of ingredients",
+            "icon": "leaf",
+            "row_content": "<p>Xylitol, Aqua/Water, Dicalcium Phosphate Dihydrate, Disodium Phosphate, Glycerin, Hydroxyapatite (Nano), Cellulose Gum, Mentha Piperita (Peppermint) Oil, Potassium Chloride, Phenoxyethanol, Xanthan Gum, Stevioside, Theobromine, Ethylhexylglycerin.</p>",
+            "page": ""
+          }
+        },
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Instructions",
+            "icon": "question_mark",
+            "row_content": "<ol><li>Apply 2 pumps to your fingertip or toothbrush and apply to your teeth.</li><li>Once applied, allow the serum to be absorbed by your teeth.</li><li>Typically, there is no need to rinse, as the serum is usually absorbed. However, if you notice any uncomfortable residue, feel free to spit or rinse.</li><li>Wait 30 minutes before eating or drinking.</li></ol><p>The Enamel Care Serum is recommended to be applied after brushing your teeth.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_9cVYxx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When should I use  Enamel Care Serum ?",
+            "icon": "check_mark",
+            "row_content": "<p>Enamel Care Serum is recommended to be used as a post-brushing treatment; however, it can also be used on its own.</p><p><strong>Recommended usage:</strong> Daily, preferably before bedtime.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KxjPMz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Cautions",
+            "icon": "lightning_bolt",
+            "row_content": "<ol><li><strong>Storage:</strong> Store the product in a cool, dry place, away from direct sunlight.</li><li><strong>Keep out of reach of children:</strong> Like all oral care products, Enamel Care Serum should be kept out of reach of children to help prevent accidental ingestion.</li></ol>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible-row-3",
+        "collapsible-row-1",
+        "3442c9b0-dbb6-4dd7-b615-9313ba45f523",
+        "collapsible_row_9cVYxx",
+        "collapsible_row_KxjPMz"
+      ],
+      "settings": {
+        "caption": "Enamel care serum - reduces tooth sensitivity",
+        "heading": "Everything you need to know",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 16,
+        "padding_bottom": 24
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "Pairs well with",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "166469373771a677b6": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox-product-reviews-app-section": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_YwK6CX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_YwK6CX"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich-text-0",
+    "collapsible-content",
+    "product-recommendations",
+    "166469373771a677b6",
+    "loox-product-reviews-app-section"
+  ]
+}
