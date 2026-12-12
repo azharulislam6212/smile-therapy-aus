@@ -125,9 +125,7 @@
         "from_price_html": "Fra {{ price }}",
         "regular_price": "Vanlig pris",
         "sale_price": "Salgspris",
-        "unit_price": "Enhetspris",
-        "comp_value": "Sammenligningsverdi",
-        "pricing_policy": "Prispolicy"
+        "unit_price": "Enhetspris"
       },
       "share": "Del dette produktet",
       "sold_out": "Utsolgt",

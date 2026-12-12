@@ -134,9 +134,7 @@
         "from_price_html": "Od {{ price }}",
         "regular_price": "Normálna cena",
         "sale_price": "Cena po zľave",
-        "unit_price": "Jednotková cena",
-        "comp_value": "Porovnávacia hodnota",
-        "pricing_policy": "Cenová politika"
+        "unit_price": "Jednotková cena"
       },
       "pickup_availability": {
         "view_store_info": "Zobraziť informácie o obchode",

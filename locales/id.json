@@ -125,9 +125,7 @@
         "from_price_html": "Dari {{ price }}",
         "regular_price": "Harga reguler",
         "sale_price": "Harga obral",
-        "unit_price": "Harga satuan",
-        "comp_value": "Nilai pembanding",
-        "pricing_policy": "Kebijakan harga"
+        "unit_price": "Harga satuan"
       },
       "share": "Bagikan produk ini",
       "sold_out": "Habis",

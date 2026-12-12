@@ -90,38 +90,8 @@
         "sale_badge_color_scheme": {
           "label": "Sale badge color scheme"
         },
-        "sale_badge_background": {
-          "label": "Sale badge background"
-        },
-        "sale_badge_text": {
-          "label": "Sale badge text"
-        },
         "sold_out_badge_color_scheme": {
           "label": "Sold out badge color scheme"
-        }
-      }
-    },
-    "pricing_policy": {
-      "name": "Pricing Policy",
-      "settings": {
-        "enable_pricing_policy": {
-          "label": "Enable Pricing Policy",
-          "info": "Shows a \"Comp value\" link with a popup under the price on product pages. Only appears when the product has a compare-at price."
-        },
-        "pricing_policy_title": {
-          "label": "Popup heading",
-          "info": "Leave blank to use the translated \"Pricing Policy\" text for each language."
-        },
-        "pricing_policy_subheading": {
-          "label": "Popup subheading",
-          "info": "Shown below the heading. Leave blank to hide."
-        },
-        "pricing_policy_content": {
-          "label": "Popup content"
-        },
-        "pricing_policy_alignment": {
-          "label": "Content alignment",
-          "info": "Applies to the popup content only. Heading and subheading stay left-aligned."
         }
       }
     },
@@ -170,21 +140,6 @@
         },
         "gradient_background_2": {
           "label": "Background 2 gradient"
-        },
-        "header__price": {
-          "content": "Price color"
-        },
-        "colors_price_regular": {
-          "label": "Regular price",
-          "info": "Used when a product is not on sale."
-        },
-        "colors_price_sale": {
-          "label": "Sale price",
-          "info": "Used for the discounted price when a product is on sale."
-        },
-        "colors_price_compare": {
-          "label": "Compare-at price",
-          "info": "Used for the crossed-out original price."
         }
       }
     },

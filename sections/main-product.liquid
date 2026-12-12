@@ -1,23 +1,3 @@
-{%- liquid
-  assign show_pricing_policy = false
-  assign pricing_policy_modal_id = ''
-  if settings.enable_pricing_policy
-    for variant in product.variants
-      if variant.compare_at_price > variant.price
-        assign show_pricing_policy = true
-        break
-      endif
-    endfor
-  endif
-  if show_pricing_policy
-    assign pricing_policy_modal_id = 'PricingPolicyModal-' | append: section.id
-    assign pricing_policy_title = settings.pricing_policy_title
-    if pricing_policy_title == blank
-      assign pricing_policy_title = 'products.product.price.pricing_policy' | t
-    endif
-  endif
--%}
-
 <section id="MainProduct-{{ section.id }}" class="page-width section-{{ section.id }}-padding" data-section="{{ section.id }}">
   {{ 'section-main-product.css' | asset_url | stylesheet_tag }}
   {{ 'component-accordion.css' | asset_url | stylesheet_tag }}
@@ -240,8 +220,8 @@
               </a>
             </div>
           {%- when 'price' -%}
-            <div class="no-js-hidden price-block" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
-              {%- render 'price', product: product, use_variant: true, show_badges: true, price_class: 'price--large', pricing_policy_modal: pricing_policy_modal_id -%}
+            <div class="no-js-hidden" id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
+              {%- render 'price', product: product, use_variant: true, show_badges: true, price_class: 'price--large' -%}
             </div>
             {%- if shop.taxes_included or shop.shipping_policy.body != blank -%}
               <div class="product__tax caption rte">
@@ -627,21 +607,6 @@
       </div>
     </modal-dialog>
   {%- endfor -%}
-
-  {%- if show_pricing_policy -%}
-    <modal-dialog id="{{ pricing_policy_modal_id }}" class="product-popup-modal pricing-policy-modal">
-      <div role="dialog" aria-label="{{ pricing_policy_title | escape }}" aria-modal="true" class="product-popup-modal__content" tabindex="-1">
-        <button id="ModalClose-PricingPolicy-{{ section.id }}" type="button" class="product-popup-modal__toggle" aria-label="{{ 'accessibility.close' | t }}">{% render 'icon-close' %}</button>
-        <div class="product-popup-modal__content-info">
-          <h2 class="h2">{{ pricing_policy_title }}</h2>
-          {%- if settings.pricing_policy_subheading != blank -%}
-            <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading | escape }}</p>
-          {%- endif -%}
-          <div class="rte pricing-policy-modal__content--{{ settings.pricing_policy_alignment | default: 'left' }}">{{ settings.pricing_policy_content }}</div>
-        </div>
-      </div>
-    </modal-dialog>
-  {%- endif -%}
 
   {%- if product.media.size > 0 -%}
     <script src="{{ 'product-modal.js' | asset_url }}" defer="defer"></script>

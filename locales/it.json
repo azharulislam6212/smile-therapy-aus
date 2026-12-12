@@ -126,9 +126,7 @@
         "from_price_html": "Da {{ price }}",
         "regular_price": "Prezzo di listino",
         "sale_price": "Prezzo scontato",
-        "unit_price": "Prezzo unitario",
-        "comp_value": "Valore comparativo",
-        "pricing_policy": "Politica dei prezzi"
+        "unit_price": "Prezzo unitario"
       },
       "share": "Condividi questo prodotto",
       "sold_out": "Esaurito",

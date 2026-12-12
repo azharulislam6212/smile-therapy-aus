@@ -126,9 +126,7 @@
         "from_price_html": "De {{ price }}",
         "regular_price": "Preço normal",
         "sale_price": "Preço promocional",
-        "unit_price": "Preço unitário",
-        "comp_value": "Valor comparativo",
-        "pricing_policy": "Política de preços"
+        "unit_price": "Preço unitário"
       },
       "share": "Compartilhar o produto",
       "sold_out": "Esgotado",

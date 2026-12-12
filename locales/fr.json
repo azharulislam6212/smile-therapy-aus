@@ -126,9 +126,7 @@
         "from_price_html": "Du {{ price }}",
         "regular_price": "Prix habituel",
         "sale_price": "Prix soldé",
-        "unit_price": "Prix unitaire",
-        "comp_value": "Valeur comparative",
-        "pricing_policy": "Politique tarifaire"
+        "unit_price": "Prix unitaire"
       },
       "share": "Partager ce produit",
       "sold_out": "Épuisé",

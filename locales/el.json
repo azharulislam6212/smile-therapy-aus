@@ -125,9 +125,7 @@
         "from_price_html": "Από {{ price }}",
         "regular_price": "Κανονική τιμή",
         "sale_price": "Τιμή έκπτωσης",
-        "unit_price": "Τιμή μονάδας",
-        "comp_value": "Συγκριτική αξία",
-        "pricing_policy": "Πολιτική τιμών"
+        "unit_price": "Τιμή μονάδας"
       },
       "share": "Κοινοποιήστε αυτό το προϊόν",
       "sold_out": "Εξαντλήθηκε",
