@@ -112,11 +112,16 @@
           "label": "Popup heading",
           "info": "Leave blank to use the translated \"Pricing Policy\" text for each language."
         },
+        "pricing_policy_subheading": {
+          "label": "Popup subheading",
+          "info": "Shown below the heading. Leave blank to hide."
+        },
         "pricing_policy_content": {
           "label": "Popup content"
         },
         "pricing_policy_alignment": {
-          "label": "Alignment"
+          "label": "Content alignment",
+          "info": "Applies to the popup content only. Heading and subheading stay left-aligned."
         }
       }
     },
