@@ -1,8 +1,8 @@
-# Live transfer: changes from 2026-12-11
+# Live transfer: changes from 2026-12-11 (updated 2026-12-13)
 
-Source commit: `0658ee6` ("updated"). The earlier commit `94f54ad` is only the initial theme import, so it is not part of this transfer.
+Source commit: `0658ee6` ("updated"), plus the Pricing Policy popup updates from 2026-12-13 (not yet committed). The earlier commit `94f54ad` is only the initial theme import, so it is not part of this transfer.
 
-Three features were added today:
+Three features were added:
 
 1. **Price colours**: regular, sale and compare-at price colours can now be set in Theme settings. The hard-coded red is gone.
 2. **Sale badge colours**: the sale badge now uses its own background and text colour pickers. The old colour-scheme dropdown is gone. The badge corner radius is adjustable in 1px steps.
@@ -10,23 +10,30 @@ Three features were added today:
 
 The product page price layout was also restyled: big price, then the compare-at price with "Comp value" under it, then the Sale badge.
 
+### Update 2026-12-13: Pricing Policy popup
+
+- **New "Popup subheading" setting**: a text field under "Popup heading". It shows directly below the heading and is hidden when left blank. The default is **"Comparable Value"**.
+- **Alignment now applies to the content only**: renamed **"Content alignment"**. Left, center and right move the popup content only. The heading and subheading always stay left-aligned.
+- **Heading and subheading share one style**: both are 16px, bold, line height 25px, navy `#0E1B4D`, with **32px** of space below each.
+- The bold "Comparable Value" line was removed from the default **Popup content**, because it now comes from the subheading field.
+
 ---
 
 ## 1. Files to copy to the live theme
 
-Copy each file **whole**. Every change in them is from today.
+Copy each file **whole**. Every change in them is from this transfer.
 
 | File | What changed |
 |---|---|
-| `assets/component-price.css` | Appended: Comp value button styles + Pricing Policy popup styles (overlay, 732px card, animation, alignment) |
+| `assets/component-price.css` | Appended: Comp value button styles + Pricing Policy popup styles (overlay, 732px card, animation). Heading and subheading share one rule (16px / bold / 32px bottom space) and always stay left; the alignment rules (`.pricing-policy-modal__content--left/center/right`) apply to the content only |
 | `assets/custom.css` | Removed the hard-coded `color: red` on prices (around line 1072). Appended the new price colour, price layout, sale badge, sold-out badge and comp-value layout rules |
-| `config/settings_schema.json` | New "Price color" group under Colors; sale badge background/text pickers; new **Pricing Policy** settings group; badge radius step 2 → 1 (default 5) |
+| `config/settings_schema.json` | New "Price color" group under Colors; sale badge background/text pickers; new **Pricing Policy** settings group (enable, heading, **subheading** with default "Comparable Value", content, content alignment); badge radius step 2 → 1 (default 5) |
 | `layout/theme.liquid` | New CSS variables: `--sale-badge-background`, `--sale-badge-text`, `--color-price-regular`, `--color-price-sale`, `--color-price-compare` |
 | `layout/password.liquid` | New CSS variables: `--sale-badge-background`, `--sale-badge-text` |
-| `sections/main-product.liquid` | Liquid at the top decides whether to show the Pricing Policy; the price block gets the `price-block` class and passes `pricing_policy_modal`; the popup `<modal-dialog>` is added after the other popups |
+| `sections/main-product.liquid` | Liquid at the top decides whether to show the Pricing Policy; the price block gets the `price-block` class and passes `pricing_policy_modal`; the popup `<modal-dialog>` is added after the other popups, with the heading `<h2>`, then the subheading `<p class="pricing-policy-modal__subheading">` (only when set), then the content `<div class="rte pricing-policy-modal__content--{alignment}">` |
 | `snippets/price.liquid` | New optional `pricing_policy_modal` parameter; compare-at price now wrapped in `div.price__compare` with the Comp value button; `price--has-comp-value` class; sale badge uses `badge--sale` |
 | `snippets/card-product.liquid` | Both sale badges (2 places) now use `badge--sale` instead of `color-{{ settings.sale_badge_color_scheme }}` |
-| `locales/en.default.schema.json` | Labels for all the new settings |
+| `locales/en.default.schema.json` | Labels for all the new settings, including "Popup subheading" and "Content alignment" |
 | `locales/*.json` (31 storefront locale files) | Added two keys under `products.product.price`: `comp_value` and `pricing_policy` |
 
 Storefront locale files, all with the same two-key addition:
@@ -81,10 +88,13 @@ shopify theme push --theme <LIVE_THEME_ID> \
 | Badges | Sale badge text | `#FFFFFF` (default) |
 | **Pricing Policy** | Enable Pricing Policy | ✅ **ON** (default is OFF, so turn it on) |
 | Pricing Policy | Popup heading | leave blank, so the translated "Pricing Policy" text is used |
-| Pricing Policy | Popup content | default "Comparable Value…" text, or the client's text |
-| Pricing Policy | Alignment | Left |
+| Pricing Policy | **Popup subheading** | `Comparable Value` (default) |
+| Pricing Policy | Popup content | default "Comp value represents…" text, or the client's text |
+| Pricing Policy | **Content alignment** | Left |
 
 Click **Save**.
+
+> ⚠️ If the live **Popup content** was already saved with the bold "Comparable Value" line at the top, "Comparable Value" will show twice. Delete that line from Popup content, then click **Save**.
 
 ---
 
@@ -92,6 +102,10 @@ Click **Save**.
 
 - [ ] Product **with** a compare-at price: big sale price, crossed-out compare-at price on the right, "Comp value ⓘ" under it, and the Sale badge
 - [ ] Clicking "Comp value" opens the popup (dark overlay, white card); the X and clicking outside both close it; the page doesn't jump sideways
+- [ ] The popup shows the heading, then the "Comparable Value" subheading, then the content; "Comparable Value" doesn't show twice
+- [ ] Heading and subheading are both 16px and bold, with 32px of space below each
+- [ ] Clearing the subheading hides it completely (no empty gap)
+- [ ] Content alignment set to Center or Right moves only the content; the heading and subheading stay left
 - [ ] Product **without** a compare-at price: no Comp value link, and the price uses the "Regular price" colour
 - [ ] Product with variants: switching variants updates the price and the Comp value link correctly
 - [ ] Sold-out product shows the Sold out badge
