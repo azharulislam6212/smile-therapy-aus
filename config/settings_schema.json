@@ -1016,7 +1016,7 @@
       {
         "type": "checkbox",
         "id": "enable_pricing_policy",
-        "default": false,
+        "default": true,
         "label": "t:settings_schema.pricing_policy.settings.enable_pricing_policy.label",
         "info": "t:settings_schema.pricing_policy.settings.enable_pricing_policy.info"
       },
@@ -1043,9 +1043,27 @@
         "visible_if": "{{ settings.enable_pricing_policy }}"
       },
       {
-        "type": "text_alignment",
+        "type": "select",
         "id": "pricing_policy_alignment",
-        "default": "left",
+        "options": [
+          {
+            "value": "left",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__1.label"
+          },
+          {
+            "value": "center",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__2.label"
+          },
+          {
+            "value": "right",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__3.label"
+          },
+          {
+            "value": "justify",
+            "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.options__4.label"
+          }
+        ],
+        "default": "justify",
         "label": "t:settings_schema.pricing_policy.settings.pricing_policy_alignment.label",
         "visible_if": "{{ settings.enable_pricing_policy }}"
       }
